@@ -22,4 +22,5 @@ classifiers = [
 micropython_tool = "micropython_tool.cli:main"
 
 [tool.setuptools]
+license-files = []
 packages = ["micropython_tool"]

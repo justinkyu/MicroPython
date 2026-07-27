@@ -1,2 +1,0 @@
-[console_scripts]
-micropython_tool = micropython_tool.cli:main
